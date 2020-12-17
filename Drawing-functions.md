@@ -17,7 +17,9 @@
 ## Fill
 ### fillRect()	KEYWORD2
 ### fillCircle()	KEYWORD2
-### fillScreen()	KEYWORD2
+### fillScreen(COLOUR);
+* COLOUR >> See colours for acceptable formats
+
 ### fillRoundRect()	KEYWORD2
 ### fillCircleHelper()	KEYWORD2
 ### fillEllipse()	KEYWORD2
