@@ -27,7 +27,7 @@
 * BACKGROUND >> optional colour number
 ### setTextSize(M);
 * M >> multiplier of font size?
-### setTextWrap()	KEYWORD2
+### setTextWrap(TRUE/FALSE);
 ### setTextDatum()	KEYWORD2
 ### getTextDatum()	KEYWORD2
 ### setTextPadding()	KEYWORD2
