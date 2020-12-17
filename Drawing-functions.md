@@ -8,7 +8,7 @@
 ## Outline
 ### drawRect(X,Y,H,W,COLOUR);
 ### drawRoundRect()	KEYWORD2
-### drawEllipse()	KEYWORD2
+### drawEllipse(X,Y,rX,rY,COLOUR);?
 ### drawCircle()	KEYWORD2
 ### drawCircleHelper()	KEYWORD2
 ### drawTriangle()	KEYWORD2
