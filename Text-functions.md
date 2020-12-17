@@ -1,7 +1,10 @@
 # Text functions
 ### drawNumber()	KEYWORD2
 ### drawFloat()	KEYWORD2
-### drawString()	KEYWORD2
+### drawString(STRING,X,Y,FONT);
+* STRING >> variable or "" 
+* X,Y >> position
+* FONT >> Optional ?
 ### drawCentreString()	KEYWORD2
 ### drawRightString()	KEYWORD2
 ### setCursor(x,y);
