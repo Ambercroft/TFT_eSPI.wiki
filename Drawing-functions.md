@@ -1,6 +1,6 @@
 # Primitives
 ### drawPixel 	KEYWORD2
-### drawLine	KEYWORD2
+### drawLine(X0,Y0,X1,Y1,COLOUR);
 ### drawFastVLine	KEYWORD2
 ### drawFastHLine	KEYWORD2
 
@@ -15,7 +15,9 @@
 
 ## Fill
 ### fillRect(X,Y,H,W,COLOUR);
-### fillCircle()	KEYWORD2
+* COLOUR >> optional?
+### fillCircle(X,Y,R,COLOUR);?
+* COLOUR >> optional?
 ### fillScreen(COLOUR);
 * COLOUR >> See colours for acceptable formats
 
