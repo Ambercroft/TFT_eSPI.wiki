@@ -13,12 +13,15 @@
 ### alphaBlend()	KEYWORD2
 ### alphaBlend24()	KEYWORD2
 # Colours
-## Predefined
+## Predefined  <Insert in Alphabetical order> 
 * TFT_BLACK
-* TFT_WHITE
-* TFT_GREEN
-* TFT_YELLOW
 * TFT_BLUE
+* TFT_BROWN
+* TFT_GREEN
+* TFT_MAGENTA
+* TFT_WHITE
+* TFT_YELLOW
+
 * TFT_RED
 ## User defined
 * #define NAME 0x0000
