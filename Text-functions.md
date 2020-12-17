@@ -1,6 +1,10 @@
 # Text functions
-### drawNumber()	KEYWORD2
-### drawFloat()	KEYWORD2
+### drawNumber(NUM,X,Y,H); ?
+* H >> optional
+### drawChar(CHAR,X,Y,H); ?
+* H >> optional
+### drawFloat(NUM,X,Y,H); ?
+* H >> optional
 ### drawString(STRING,X,Y,FONT);
 * STRING >> variable or "" 
 * X,Y >> position
@@ -11,8 +15,10 @@
 * DECPRECATED ?
 ### setCursor(x,y);
 * x,y >> Set the cursor position to x,y
-### getCursorX()	KEYWORD2
-### getCursorY()	KEYWORD2
+### getCursorX();
+* Returns X int?
+### getCursorY();
+* Returns Y int?
 ### setTextColor(FOREGROUND,BACKGROUND);
 * FOREGROUND >> required colour number
 * BACKGROUND >> optional colour number
