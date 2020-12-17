@@ -1,5 +1,5 @@
 # Primitives
-### drawPixel 	KEYWORD2
+### drawPixel(X,Y,COLOUR);
 ### drawLine(X0,Y0,X1,Y1,COLOUR);
 ### drawFastVLine(X0,Y0,H,COLOUR);
 ### drawFastHLine(X0,Y0,W,COLOUR);
