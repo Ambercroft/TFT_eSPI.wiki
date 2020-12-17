@@ -24,7 +24,8 @@
 ### setTextColor(FOREGROUND,BACKGROUND);
 * FOREGROUND >> required colour number
 * BACKGROUND >> optional colour number
-### setTextSize()	KEYWORD2
+### setTextSize(M);
+* M >> multiplier of font size?
 ### setTextWrap()	KEYWORD2
 ### setTextDatum()	KEYWORD2
 ### getTextDatum()	KEYWORD2
@@ -32,6 +33,9 @@
 ### getTextPadding()	KEYWORD2
 # Font functions
 ### setFreeFont()	KEYWORD2
-### setTextFont()	KEYWORD2
+### setTextFont(FONT);
 ### textWidth()	KEYWORD2
 ### fontHeight()	KEYWORD2
+### print(TEXT);
+### println(TEXT);
+* print(); with the addition of lf & cr
