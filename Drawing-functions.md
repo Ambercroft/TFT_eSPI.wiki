@@ -9,7 +9,7 @@
 ### drawRect(X,Y,H,W,COLOUR);
 ### drawRoundRect()	KEYWORD2
 ### drawEllipse(X,Y,rX,rY,COLOUR);?
-### drawCircle()	KEYWORD2
+### drawCircle(X,Y,R,COLOUR);
 ### drawCircleHelper()	KEYWORD2
 ### drawTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
 * X0,Y0 >> Peak
