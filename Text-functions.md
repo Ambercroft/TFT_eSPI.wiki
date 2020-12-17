@@ -4,7 +4,8 @@
 ### drawString()	KEYWORD2
 ### drawCentreString()	KEYWORD2
 ### drawRightString()	KEYWORD2
-### setCursor()	KEYWORD2
+### setCursor(x,y);
+* x,y >> Cursor position at x,y
 ### getCursorX()	KEYWORD2
 ### getCursorY()	KEYWORD2
 ### setTextColor()	KEYWORD2
