@@ -1,6 +1,6 @@
 # Button class
 
-###TFT_eSPI_Button CLASS
+### TFT_eSPI_Button CLASS
 
 # Button functions
 
