@@ -16,8 +16,9 @@
 * DECPRECATED ?
 ### drawRightString(STRING,X,Y,FONT);
 * DECPRECATED ?
-### setCursor(x,y);
+### setCursor(x,y,?);
 * x,y >> Set the cursor position to x,y
+* ? >> Another parm optional ?
 ### getCursorX();
 * Returns X int?
 ### getCursorY();
