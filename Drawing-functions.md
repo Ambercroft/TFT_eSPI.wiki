@@ -6,4 +6,22 @@
 ### drawFastHLine	KEYWORD2
 
 # Shapes
-### fillRect	KEYWORD2
+## Outline
+### drawRect()	KEYWORD2
+### drawRoundRect()	KEYWORD2
+### drawEllipse()	KEYWORD2
+### drawCircle()	KEYWORD2
+### drawCircleHelper()	KEYWORD2
+### drawTriangle()	KEYWORD2
+
+## Fill
+### fillRect()	KEYWORD2
+### fillCircle()	KEYWORD2
+### fillScreen()	KEYWORD2
+### fillRoundRect()	KEYWORD2
+### fillCircleHelper()	KEYWORD2
+### fillEllipse()	KEYWORD2
+### fillTriangle()	KEYWORD2
+***
+
+# SORT ME****
