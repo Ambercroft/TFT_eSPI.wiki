@@ -7,8 +7,8 @@
 # Shapes
 ## Outline
 ### drawRect(X,Y,H,W,COLOUR);
-### drawRoundRect()	KEYWORD2
-### drawEllipse(X,Y,rX,rY,COLOUR);?
+### drawRoundRect(X,Y,H,W,COLOUR);
+### drawEllipse(X,Y,rX,rY,COLOUR);
 ### drawCircle(X,Y,R,COLOUR);
 ### drawCircleHelper()	KEYWORD2
 ### drawTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
@@ -26,11 +26,11 @@
 * R >> radius
 * COLOUR >> optional?
 ### fillScreen(COLOUR);
-* COLOUR >> See colours for acceptable formats
+* COLOUR >> optional ?
 
-### fillRoundRect()	KEYWORD2
+### fillRoundRect(X,Y,H,W,COLOUR);
 ### fillCircleHelper()	KEYWORD2
-### fillEllipse()	KEYWORD2
+### fillEllipse(X,Y,rX,rY,COLOUR);
 ### fillTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
 ***
 
