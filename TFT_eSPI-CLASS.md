@@ -23,8 +23,7 @@ width	KEYWORD2
 
 ***
 # SORT ME
-### pushColor() KEYWORD2
-### pushColors() KEYWORD2
+
 ### pushBlock() KEYWORD2
 ### pushPixels() KEYWORD2
 ### readPixel()	 KEYWORD2
@@ -55,13 +54,7 @@ commandList	KEYWORD2
 readcommand8	KEYWORD2
 readcommand16	KEYWORD2
 readcommand32	KEYWORD2
-color565	KEYWORD2
-color8to16	KEYWORD2
-color16to8	KEYWORD2
-color16to24	KEYWORD2
-color24to16	KEYWORD2
-alphaBlend	KEYWORD2
-alphaBlend24	KEYWORD2
+
 initDMA	KEYWORD2
 deInitDMA	KEYWORD2
 pushImageDMA	KEYWORD2
@@ -69,7 +62,7 @@ pushPixelsDMA	KEYWORD2
 dmaBusy	KEYWORD2
 dmaWait	KEYWORD2
 startWrite	KEYWORD2
-writeColor	KEYWORD2
+
 endWrite	KEYWORD2
 setAttribute	KEYWORD2
 getAttribute	KEYWORD2
