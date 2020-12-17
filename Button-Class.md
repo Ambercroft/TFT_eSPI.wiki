@@ -4,11 +4,11 @@ TFT_eSPI_Button CLASS
 
 # Button functions
 
-## initButton()	KEYWORD2 
+###initButton()	KEYWORD2 
 
-## initButtonUL()	KEYWORD2 
+###initButtonUL()	KEYWORD2 
 
-## setLabelDatum() 	KEYWORD2 
+###setLabelDatum() 	KEYWORD2 
 
 ## drawButton() 	KEYWORD2 
 
