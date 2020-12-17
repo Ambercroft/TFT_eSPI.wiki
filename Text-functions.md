@@ -11,8 +11,9 @@
 * X,Y >> position
 * FONT >> Optional ?
 ### drawCentreString(STRING,X,Y,FONT);
+* Is it FONT or H?
 * DECPRECATED ?
-### drawRightString();
+### drawRightString(STRING,X,Y,FONT);
 * DECPRECATED ?
 ### setCursor(x,y);
 * x,y >> Set the cursor position to x,y
