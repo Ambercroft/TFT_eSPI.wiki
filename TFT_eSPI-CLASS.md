@@ -1,11 +1,7 @@
-# Methods available for TFT_eSPI
+# TFT_eSPI  CLASS
 
-drawPixel 	KEYWORD2
-drawChar	KEYWORD2
-drawLine	KEYWORD2
-drawFastVLine	KEYWORD2
-drawFastHLine	KEYWORD2
-fillRect	KEYWORD2
+
+
 height	KEYWORD2
 width	KEYWORD2
 setRotation	KEYWORD2
