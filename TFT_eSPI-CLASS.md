@@ -7,7 +7,7 @@ width	KEYWORD2
 
 # Functions
 ### setRotation(n);  
-* n *  0 - 3 Clockwise rotation 90 degree steps
+* n >> 0 - 3 Clockwise rotation 90 degree steps
 ### getRotation() KEYWORD2
 ### invertDisplay() 	KEYWORD2
 ### setAddrWindow() 	KEYWORD2
