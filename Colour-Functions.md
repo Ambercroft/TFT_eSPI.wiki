@@ -18,6 +18,7 @@ Adding background colour overwrites existing text automatically
 * TFT_BLACK
 * TFT_BLUE
 * TFT_BROWN
+* TFT_CYAN
 * TFT_GREEN
 * TFT_MAGENTA
 * TFT_WHITE
