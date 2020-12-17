@@ -6,7 +6,10 @@ Adding background colour overwrites existing text automatically
 ### pushColor() KEYWORD2
 ### pushColors() KEYWORD2
 ### writeColor()	KEYWORD2
-### color565()	KEYWORD2
+### color565(R,G,B); ?
+* 5 bits for Red from #FF
+* 6 bits for Green from #FF
+* 5 bits for Blue from #FF
 ### color8to16()	KEYWORD2
 ### color16to8()	KEYWORD2
 ### color16to24()	KEYWORD2
