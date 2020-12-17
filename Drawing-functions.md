@@ -12,11 +12,18 @@
 ### drawCircle()	KEYWORD2
 ### drawCircleHelper()	KEYWORD2
 ### drawTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
+* X0,Y0 >> Peak
+* X1,Y1 >> Bottom left
+* X2,Y2 >> Bottom right
 
 ## Fill
 ### fillRect(X,Y,H,W,COLOUR);
+* X,Y >> centre point
+* R >> radius
 * COLOUR >> optional?
-### fillCircle(X,Y,R,COLOUR);?
+### fillCircle(X,Y,R,COLOUR);
+* X,Y >> centre point
+* R >> radius
 * COLOUR >> optional?
 ### fillScreen(COLOUR);
 * COLOUR >> See colours for acceptable formats
