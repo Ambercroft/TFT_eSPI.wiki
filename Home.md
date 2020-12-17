@@ -7,4 +7,4 @@ Functions rely on the TFT_eSPI Class are titled with 'function'.
 Separate classes have the required class at the top and are titled with 'CLASS'.
 
 ## EDITING
-Any functions which are deprecated should be so marked but not removed. This should prevent the function from being added accidentally at a later date.
+Any functions which are deprecated should be so marked but not removed. This should prevent the function from being added accidentally at a later date. Any replacement should referred so the reader knows the the new programming structure.
