@@ -10,7 +10,7 @@
 * STRING >> variable or "" 
 * X,Y >> position
 * FONT >> Optional ?
-### drawCentreString();
+### drawCentreString(STRING,X,Y,FONT);
 * DECPRECATED ?
 ### drawRightString();
 * DECPRECATED ?
