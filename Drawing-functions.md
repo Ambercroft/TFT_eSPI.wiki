@@ -24,7 +24,7 @@
 ### fillRoundRect()	KEYWORD2
 ### fillCircleHelper()	KEYWORD2
 ### fillEllipse()	KEYWORD2
-### fillTriangle()	KEYWORD2
+### fillTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
 ***
 
 ## SORT ME
