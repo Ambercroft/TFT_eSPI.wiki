@@ -32,11 +32,16 @@
 ### getTextDatum()	KEYWORD2
 ### setTextPadding()	KEYWORD2
 ### getTextPadding()	KEYWORD2
+# Print functions
+### print(TEXT,TYPE);
+* TEXT >> "", *pointer, NUM
+* TYPE >> CHR, HEX, DEC, OCT = Optional, DEFAULT CHR
+### println(TEXT,TYPE);
+* TEXT >> "", *pointer, NUM
+* TYPE >> CHR, HEX, DEC, OCT = Optional, DEFAULT CHR
+* print(); with the addition of lf & cr
 # Font functions
 ### setFreeFont()	KEYWORD2
 ### setTextFont(FONT);
 ### textWidth()	KEYWORD2
 ### fontHeight()	KEYWORD2
-### print(TEXT);
-### println(TEXT);
-* print(); with the addition of lf & cr
