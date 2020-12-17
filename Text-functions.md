@@ -6,6 +6,7 @@
 ### drawFloat(NUM,X,Y,H,F); ?
 * H >> Height optional?
 * F >> font optional ?
+* Return value ?
 ### drawString(STRING,X,Y,FONT);
 * STRING >> variable or "" 
 * X,Y >> position
