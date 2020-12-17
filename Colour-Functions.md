@@ -1,7 +1,7 @@
 # Colour functions
 ### setTextColor(FOREGROUND,BACKGROUND);
-*FOREGROUND >> required
-*BACKGROUND >> optional
+* FOREGROUND >> required
+* BACKGROUND >> optional
 ### pushColor() KEYWORD2
 ### pushColors() KEYWORD2
 ### writeColor()	KEYWORD2
