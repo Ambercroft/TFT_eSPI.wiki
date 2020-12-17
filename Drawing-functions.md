@@ -7,7 +7,7 @@
 
 # Shapes
 ## Outline
-### drawRect()	KEYWORD2
+### drawRect(X,Y,H,W,COLOUR);
 ### drawRoundRect()	KEYWORD2
 ### drawEllipse()	KEYWORD2
 ### drawCircle()	KEYWORD2
@@ -15,7 +15,7 @@
 ### drawTriangle()	KEYWORD2
 
 ## Fill
-### fillRect()	KEYWORD2
+### fillRect(X,Y,H,W,COLOUR);
 ### fillCircle()	KEYWORD2
 ### fillScreen(COLOUR);
 * COLOUR >> See colours for acceptable formats
@@ -26,4 +26,4 @@
 ### fillTriangle()	KEYWORD2
 ***
 
-# SORT ME****
+## SORT ME
