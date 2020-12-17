@@ -2,14 +2,16 @@
 
 ## Display Settings
 
-int32_t h=height();
+int32_t h=height();  
+
 int32_t w=width();
 
 # Functions
 ### setRotation(n);  
 * n >> 0 - 3 Clockwise rotation 90 degree steps
 ### getRotation() KEYWORD2
-### invertDisplay() 	KEYWORD2
+### invertDisplay(TRUE/FALSE);
+
 ### setAddrWindow() 	KEYWORD2
 ### setWindow() 	KEYWORD2
 ### setViewport() KEYWORD2
