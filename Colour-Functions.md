@@ -25,9 +25,19 @@ Adding background colour overwrites existing text automatically
 * TFT_YELLOW
 
 * TFT_RED
-## User defined
+## User defined  < From code : Verify before use >
 * #define NAME 0x0000
 * 0x0000 >> BLACK
-* 0xFFFF >> WHITE
-* 0x5AEB >> GRAY
+* 0x1F00 >> BLUE
 * 0x38E0 >> BROWN
+* 0x79E0 >> BROWN ish?
+* 0x7FF0 >> CYAN
+* 0x5AEB >> GRAY
+* 0x7BEF >> GRAY DARK
+* 0xBDF7 >> GRAY LIGHT
+* 0x7E00 >> GREEN
+* 0xFBE0 >> ORANGE
+* 0xF81F >> PINK
+* 0xF800 >> RED
+* 0xFFFF >> WHITE
+* 0xFFE0 >> YELLOW
