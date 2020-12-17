@@ -1,4 +1,4 @@
-Methods available for TFT_eSPI
+# Methods available for TFT_eSPI
 
 drawPixel 	KEYWORD2
 drawChar	KEYWORD2
@@ -107,12 +107,7 @@ getSPIinstance	KEYWORD2
 
 
 
-# Smooth font functions
 
-loadFont	KEYWORD2
-unloadFont	KEYWORD2
-getUnicodeIndex	KEYWORD2
-showFont	KEYWORD2
 
 
 # Button class
