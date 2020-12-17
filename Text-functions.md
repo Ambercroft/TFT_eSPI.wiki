@@ -5,8 +5,10 @@
 * STRING >> variable or "" 
 * X,Y >> position
 * FONT >> Optional ?
-### drawCentreString()	KEYWORD2
-### drawRightString()	KEYWORD2
+### drawCentreString();
+* DECPRECATED ?
+### drawRightString();
+* DECPRECATED ?
 ### setCursor(x,y);
 * x,y >> Set the cursor position to x,y
 ### getCursorX()	KEYWORD2
