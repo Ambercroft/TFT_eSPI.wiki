@@ -1,6 +1,5 @@
 # Primitives
 ### drawPixel 	KEYWORD2
-### drawChar(CHAR,X,Y,H); ?
 ### drawLine	KEYWORD2
 ### drawFastVLine	KEYWORD2
 ### drawFastHLine	KEYWORD2
