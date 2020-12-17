@@ -13,7 +13,9 @@
 * x,y >> Set the cursor position to x,y
 ### getCursorX()	KEYWORD2
 ### getCursorY()	KEYWORD2
-### setTextColor()	KEYWORD2
+### setTextColor(FOREGROUND,BACKGROUND);
+* FOREGROUND >> required colour number
+* BACKGROUND >> optional colour number
 ### setTextSize()	KEYWORD2
 ### setTextWrap()	KEYWORD2
 ### setTextDatum()	KEYWORD2
