@@ -1,37 +1,37 @@
 # TFT_eSPI  CLASS
 
-
+## Display Settings
 
 height	KEYWORD2
 width	KEYWORD2
+
 # Functions
-setRotation()	KEYWORD2
-getRotation() KEYWORD2
-invertDisplay() 	KEYWORD2
-setAddrWindow() 	KEYWORD2
-setWindow() 	KEYWORD2
+### setRotation()	KEYWORD2
+### getRotation() KEYWORD2
+### invertDisplay() 	KEYWORD2
+### setAddrWindow() 	KEYWORD2
+### setWindow() 	KEYWORD2
+### setViewport() KEYWORD2
+### resetViewport() KEYWORD2
+### getViewportX()	KEYWORD2
+### getViewportY() KEYWORD2
+### getViewportWidth()	KEYWORD2
+### getViewportHeight()	KEYWORD2
+### getViewportDatum()	KEYWORD2
+### frameViewport() KEYWORD2
 
-setViewport() KEYWORD2
-resetViewport() KEYWORD2
-getViewportX()	KEYWORD2
-getViewportY() KEYWORD2
-getViewportWidth()	KEYWORD2
-getViewportHeight()	KEYWORD2
-getViewportDatum()	KEYWORD2
-frameViewport() KEYWORD2
+### pushColor() KEYWORD2
+### pushColors() KEYWORD2
+### pushBlock() KEYWORD2
+### pushPixels() KEYWORD2
+### readPixel()	 KEYWORD2
+### tft_Read_8() KEYWORD2
+### begin_SDA_Read()	KEYWORD2
+### end_SDA_Read()	KEYWORD2
 
-pushColor() KEYWORD2
-pushColors() KEYWORD2
-pushBlock() KEYWORD2
-pushPixels() KEYWORD2
-readPixel()	 KEYWORD2
-tft_Read_8() KEYWORD2
-begin_SDA_Read()	KEYWORD2
-end_SDA_Read()	KEYWORD2
-
-setSwapBytes	KEYWORD2
-getSwapBytes	KEYWORD2
-drawBitmap	KEYWORD2
+### setSwapBytes()	KEYWORD2
+### getSwapBytes()	KEYWORD2
+### drawBitmap()	KEYWORD2
 drawXBitmap	KEYWORD2
 setPivot	KEYWORD2
 getPivotX	KEYWORD2
@@ -40,25 +40,7 @@ readRect	KEYWORD2
 pushRect	KEYWORD2
 pushImage	KEYWORD2
 readRectRGB	KEYWORD2
-drawNumber	KEYWORD2
-drawFloat	KEYWORD2
-drawString	KEYWORD2
-drawCentreString	KEYWORD2
-drawRightString	KEYWORD2
-setCursor	KEYWORD2
-getCursorX	KEYWORD2
-getCursorY	KEYWORD2
-setTextColor	KEYWORD2
-setTextSize	KEYWORD2
-setTextWrap	KEYWORD2
-setTextDatum	KEYWORD2
-getTextDatum	KEYWORD2
-setTextPadding	KEYWORD2
-getTextPadding	KEYWORD2
-setFreeFont	KEYWORD2
-setTextFont	KEYWORD2
-textWidth	KEYWORD2
-fontHeight	KEYWORD2
+
 decodeUTF8	KEYWORD2
 write	KEYWORD2
 setCallback	KEYWORD2
