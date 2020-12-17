@@ -17,7 +17,7 @@
 * TFT_BLACK
 * TFT_WHITE
 * TFT_GREEN
-* TFT_YELLOW ?
+* TFT_YELLOW
 * TFT_BLUE
 * TFT_RED
 ## User defined
@@ -25,3 +25,4 @@
 * 0x0000 >> BLACK
 * 0xFFFF >> WHITE
 * 0x5AEB >> GRAY
+* 0x38E0 >> BROWN
