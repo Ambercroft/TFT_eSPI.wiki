@@ -1,6 +1,6 @@
 # Button class
 
-TFT_eSPI_Button CLASS
+###TFT_eSPI_Button CLASS
 
 # Button functions
 
@@ -16,8 +16,8 @@ TFT_eSPI_Button CLASS
 
 ### press()	KEYWORD2 
 
-## isPressed	KEYWORD2 
+### isPressed	KEYWORD2 
 
-## justPressed() 	KEYWORD2 
+### justPressed() 	KEYWORD2 
 
-## justReleased()	KEYWORD2 
+### justReleased()	KEYWORD2 
