@@ -1,4 +1,7 @@
 # Colour functions
+### setTextColor(FOREGROUND,BACKGROUND);
+*FOREGROUND >> required
+*BACKGROUND >> optional
 ### pushColor() KEYWORD2
 ### pushColors() KEYWORD2
 ### writeColor()	KEYWORD2
@@ -9,10 +12,16 @@
 ### color24to16()	KEYWORD2
 ### alphaBlend()	KEYWORD2
 ### alphaBlend24()	KEYWORD2
-# Defined colours
+# Colours
+## Predefined
 * TFT_BLACK
 * TFT_WHITE
 * TFT_GREEN
 * TFT_YELLOW ?
 * TFT_BLUE
 * TFT_RED
+## User defined
+* #define NAME 0x0000
+* 0x0000 >> BLACK
+* 0xFFFF >> WHITE
+* 0x5AEB >> GRAY
