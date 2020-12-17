@@ -12,7 +12,7 @@
 # Defined colours
 * TFT_BLACK
 * TFT_WHITE
-* TFT_GREEN ?
+* TFT_GREEN
 * TFT_YELLOW ?
 * TFT_BLUE
 * TFT_RED
