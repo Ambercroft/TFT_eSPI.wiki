@@ -2,6 +2,7 @@
 ### setTextColor(FOREGROUND,BACKGROUND);
 * FOREGROUND >> required
 * BACKGROUND >> optional
+Adding background colour overwrites existing text automatically 
 ### pushColor() KEYWORD2
 ### pushColors() KEYWORD2
 ### writeColor()	KEYWORD2
