@@ -2,8 +2,8 @@
 
 ## Display Settings
 
-height	KEYWORD2
-width	KEYWORD2
+int32_t h=height();
+int32_t w=width();
 
 # Functions
 ### setRotation(n);  
@@ -39,7 +39,7 @@ setPivot	KEYWORD2
 getPivotX	KEYWORD2
 getPivotY	KEYWORD2
 readRect	KEYWORD2
-pushRect	KEYWORD2
+pushRect(X,Y,W,H,IMG);
 pushImage	KEYWORD2
 readRectRGB	KEYWORD2
 
