@@ -3,8 +3,9 @@
 * H >> optional
 ### drawChar(CHAR,X,Y,H); ?
 * H >> optional
-### drawFloat(NUM,X,Y,H); ?
-* H >> optional
+### drawFloat(NUM,X,Y,H,F); ?
+* H >> Height optional?
+* F >> font optional ?
 ### drawString(STRING,X,Y,FONT);
 * STRING >> variable or "" 
 * X,Y >> position
