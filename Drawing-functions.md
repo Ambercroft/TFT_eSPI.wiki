@@ -1,8 +1,8 @@
 # Primitives
 ### drawPixel 	KEYWORD2
 ### drawLine(X0,Y0,X1,Y1,COLOUR);
-### drawFastVLine	KEYWORD2
-### drawFastHLine	KEYWORD2
+### drawFastVLine(X0,Y0,H,COLOUR);
+### drawFastHLine(X0,Y0,W,COLOUR);
 
 # Shapes
 ## Outline
@@ -11,7 +11,7 @@
 ### drawEllipse(X,Y,rX,rY,COLOUR);?
 ### drawCircle()	KEYWORD2
 ### drawCircleHelper()	KEYWORD2
-### drawTriangle()	KEYWORD2
+### drawTriangle(X0,Y0,X1,Y2,X2,Y3,COLOUR);
 
 ## Fill
 ### fillRect(X,Y,H,W,COLOUR);
