@@ -28,3 +28,10 @@ TFT_eSprite	Class
 ### drawGlyph()	KEYWORD2
 ### printToSprite()	KEYWORD2
 ### pushSprite()	KEYWORD2
+
+
+***
+
+## SORT ME
+Put function here if uncertain the position to be placed on page.
+
