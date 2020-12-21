@@ -1,13 +1,13 @@
 # TFT_eSPI  CLASS
 
 ## Display Settings
-###int32_t h=height(void); ?? int32 or int16
-Return the pixel height of the display.
+### int32_t h=height(void); ?? int32 or int16
+Return the pixel height of the display.  
 Ref: _setRotation(); getRotation();_   
 
-###int32_t w=width(void); ?? int32 or int16
-Return the pixel width of the display.
-Ref: _setRotation(); getRotation();_
+### int32_t w=width(void); ?? int32 or int16
+Return the pixel width of the display.  
+Ref: _setRotation(); getRotation();_  
 
 # Functions
 ### setRotation(uint8_t n);
@@ -34,20 +34,20 @@ Define an area to receive a a stream of pixels
 * X1,Y1 >> end point
 
 ### setViewport() KEYWORD2 =NO MATCH=
-### resetViewport() KEYWORD2
-### getViewportX()	KEYWORD2
-### getViewportY() KEYWORD2
-### getViewportWidth()	KEYWORD2
-### getViewportHeight()	KEYWORD2
-### getViewportDatum()	KEYWORD2
-### frameViewport() KEYWORD2
+### resetViewport() KEYWORD2 =NO MATCH=
+### getViewportX()	KEYWORD2 =NO MATCH=
+### getViewportY() KEYWORD2 =NO MATCH=
+### getViewportWidth()	KEYWORD2 =NO MATCH=
+### getViewportHeight()	KEYWORD2 =NO MATCH=
+### getViewportDatum()	KEYWORD2 =NO MATCH=
+### frameViewport() KEYWORD2 =NO MATCH=
 
 ***
 # SORT ME
 
-### pushBlock() KEYWORD2
-### pushPixels() KEYWORD2
-### readPixel()	 KEYWORD2
+### pushBlock() KEYWORD2 =NO MATCH=
+### pushPixels() KEYWORD2 =NO MATCH=
+
 ### tft_Read_8() KEYWORD2
 ### begin_SDA_Read()	KEYWORD2
 ### end_SDA_Read()	KEYWORD2
