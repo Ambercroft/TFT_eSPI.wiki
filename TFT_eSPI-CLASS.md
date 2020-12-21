@@ -59,7 +59,7 @@ Put function here if uncertain the position to be placed on page.
 ### decodeUTF8	KEYWORD2
 ### write	KEYWORD2
 ### setCallback	KEYWORD2
-### fontsLoaded	KEYWORD2
+
 ### spiwrite	KEYWORD2
 ### writecommand	KEYWORD2
 ### writedata	KEYWORD2
