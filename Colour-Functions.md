@@ -46,3 +46,8 @@ Adding background colour overwrites existing text automatically
 * 0xF800 >> RED
 * 0xFFFF >> WHITE
 * 0xFFE0 >> YELLOW
+
+***
+
+## SORT ME
+Put function here if uncertain the position to be placed on page.
