@@ -54,17 +54,7 @@ Put function here if uncertain the position to be placed on page.
 ### begin_SDA_Read()	KEYWORD2
 ### end_SDA_Read()	KEYWORD2
 
-### setSwapBytes()	KEYWORD2
-### getSwapBytes()	KEYWORD2
-### drawBitmap()	KEYWORD2
-### drawXBitmap()	KEYWORD2
-### setPivot	KEYWORD2
-### getPivotX	KEYWORD2
-### getPivotY	KEYWORD2
-### readRect	KEYWORD2
-### pushRect(X,Y,W,H,IMG);
-### pushImage	KEYWORD2
-### readRectRGB	KEYWORD2
+
 
 ### decodeUTF8	KEYWORD2
 ### write	KEYWORD2
