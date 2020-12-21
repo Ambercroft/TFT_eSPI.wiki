@@ -22,8 +22,9 @@ Unless another class is invoked, all functions would use ( assume last line is u
 Any functions which are deprecated should be so marked but not removed. This should prevent the function from being added accidentally at a later date. Refer any replacement so the reader knows the the new programming structure.
 
 ## Format
-Function 
-Description
-Description of passed parameters
-Description of returned parameters. Assumed void unless described here.
-Reference to closely coupled functions
+Function   
+Description  
+Description of passed parameters  
+Description of returned parameters. Assumed void unless described here.  
+Reference to closely coupled functions  
+Reference to example programs  
