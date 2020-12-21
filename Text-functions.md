@@ -118,4 +118,9 @@ Return the height of a font.
 Return value showing fonts loaded
 * Returns uint16_t FONTS.
 
+***
+
+## SORT ME
+Put function here if uncertain the position to be placed on page.
+
 
