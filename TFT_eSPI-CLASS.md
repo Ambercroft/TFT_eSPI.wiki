@@ -1,20 +1,39 @@
 # TFT_eSPI  CLASS
 
 ## Display Settings
+###int32_t h=height(void); ?? int32 or int16
+Return the pixel height of the display.
+Ref: _setRotation(); getRotation();_   
 
-int32_t h=height();  
-
-int32_t w=width();
+###int32_t w=width(void); ?? int32 or int16
+Return the pixel width of the display.
+Ref: _setRotation(); getRotation();_
 
 # Functions
-### setRotation(n);  
+### setRotation(uint8_t n);
+Rotate the screen orentation 
 * n >> 0 - 3 Clockwise rotation 90 degree steps
-### getRotation() KEYWORD2
-### invertDisplay(TRUE/FALSE);
+* n >> 4 - 7 BMP drawing ?? separate for BMP  
+### getRotation(void);
+Returns rotation value 
+* return uint_8   
+Ref: _setRotation()_
 
-### setAddrWindow() 	KEYWORD2
-### setWindow() 	KEYWORD2
-### setViewport() KEYWORD2
+### invertDisplay(bool i);
+Inverts the display colours.
+* i >> 0 normal, 1 invert ( can use TRUE / FALSE )
+
+### setAddrWindow(int32_t X0,int32_t Y0, int32_t W, int32_t H);
+Define an area to receive a a stream of pixels
+* X0,Y0 >> origin
+* W, H >> Width, Height in pixels
+
+### setWindow(int32_t X0,int32_t Y0, int32_t X1, int32_t Y1);
+Define an area to receive a a stream of pixels
+* X0,Y0 >> origin
+* X1,Y1 >> end point
+
+### setViewport() KEYWORD2 =NO MATCH=
 ### resetViewport() KEYWORD2
 ### getViewportX()	KEYWORD2
 ### getViewportY() KEYWORD2
