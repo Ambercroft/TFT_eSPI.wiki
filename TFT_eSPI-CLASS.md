@@ -43,7 +43,9 @@ Define an area to receive a a stream of pixels
 ### frameViewport() KEYWORD2 =NO MATCH=
 
 ***
-# SORT ME
+
+## SORT ME
+Put function here if uncertain the position to be placed on page.
 
 ### pushBlock() KEYWORD2 =NO MATCH=
 ### pushPixels() KEYWORD2 =NO MATCH=
@@ -55,42 +57,38 @@ Define an area to receive a a stream of pixels
 ### setSwapBytes()	KEYWORD2
 ### getSwapBytes()	KEYWORD2
 ### drawBitmap()	KEYWORD2
-drawXBitmap	KEYWORD2
-setPivot	KEYWORD2
-getPivotX	KEYWORD2
-getPivotY	KEYWORD2
-readRect	KEYWORD2
-pushRect(X,Y,W,H,IMG);
-pushImage	KEYWORD2
-readRectRGB	KEYWORD2
+### drawXBitmap()	KEYWORD2
+### setPivot	KEYWORD2
+### getPivotX	KEYWORD2
+### getPivotY	KEYWORD2
+### readRect	KEYWORD2
+### pushRect(X,Y,W,H,IMG);
+### pushImage	KEYWORD2
+### readRectRGB	KEYWORD2
 
-decodeUTF8	KEYWORD2
-write	KEYWORD2
-setCallback	KEYWORD2
-fontsLoaded	KEYWORD2
-spiwrite	KEYWORD2
-writecommand	KEYWORD2
-writedata	KEYWORD2
-commandList	KEYWORD2
-readcommand8	KEYWORD2
-readcommand16	KEYWORD2
-readcommand32	KEYWORD2
+### decodeUTF8	KEYWORD2
+### write	KEYWORD2
+### setCallback	KEYWORD2
+### fontsLoaded	KEYWORD2
+### spiwrite	KEYWORD2
+### writecommand	KEYWORD2
+### writedata	KEYWORD2
+### commandList	KEYWORD2
+### readcommand8	KEYWORD2
+### readcommand16	KEYWORD2
+### readcommand32	KEYWORD2
 
-initDMA	KEYWORD2
-deInitDMA	KEYWORD2
-pushImageDMA	KEYWORD2
-pushPixelsDMA	KEYWORD2
-dmaBusy	KEYWORD2
-dmaWait	KEYWORD2
-startWrite	KEYWORD2
+### initDMA	KEYWORD2
+### deInitDMA	KEYWORD2
+### pushImageDMA	KEYWORD2
+### pushPixelsDMA	KEYWORD2
+### dmaBusy	KEYWORD2
+### dmaWait	KEYWORD2
+### startWrite	KEYWORD2
 
-endWrite	KEYWORD2
-setAttribute	KEYWORD2
-getAttribute	KEYWORD2
-getSetup	KEYWORD2
-getSPIinstance	KEYWORD2
-
-
-
-
+### endWrite	KEYWORD2
+### setAttribute	KEYWORD2
+### getAttribute	KEYWORD2
+### getSetup	KEYWORD2
+### getSPIinstance	KEYWORD2
 
