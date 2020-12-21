@@ -75,7 +75,12 @@ Note : Foreground colour maybe overridden by individual functions.
 Allows use of multiple font sizes with out loading extra font sizes. ?? 
 * M >> Multiplier of font size.  
 
-### setTextWrap(TRUE/FALSE);
+### SetTextWrap(bool X, bool Y);
+Set text wrap at the end of line.
+* X >> Wrap at the end of line ( screen )??.
+* Y >> Wrap at the bottom of screen.
+
+
 ### setTextDatum()	KEYWORD2
 ### getTextDatum()	KEYWORD2
 ### setTextPadding()	KEYWORD2
@@ -112,10 +117,5 @@ Return the height of a font.
 ### fontLoaded(void);
 Return value showing fonts loaded
 * Returns uint16_t FONTS.
-
-### SetTextWrap(bool X, bool Y);
-Set text wrap at the end of line.
-* X >> Wrap at the end of line ( screen )??.
-* Y >> Wrap at the bottom of screen.
 
 
