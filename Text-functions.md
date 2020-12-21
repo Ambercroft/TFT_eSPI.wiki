@@ -22,21 +22,21 @@ Draw a float number with height?? font?? Prints seven non zero digits maximum.
 * H >> Height optional??  
 * F >> font optional ??  
 * Return a uint16_t ??  
-* Colour predefined in Text colour??
+Ref : See _setTextColor()_
 
 ### drawString(STRING, uint32_t X0,uint32_t Y0, uint8_t FONT);
 Draw string with padding if defined.
 * STRING >> variable (const String&) or "" (const char*) to draw.
 * X0,Y0 >> position
-* FONT >> Optional ?
-* Colour predefined in Text Colour??
+* FONT >> Optional ?  
+Ref : See _setTextColor()_
 
 ### drawCentreString(STRING, uint32_t X0,uint32_t Y0, uint8_t FONT);
 Draw string centred on X0.  
 * STRING >> variable (const String&) or "" (const char*) to draw.  
 * X0,Y0 >> position  
 * FONT >> Optional ?  
-* Colour predefined in Text Colour??  
+Ref : See _setTextColor()_
 * Is it FONT or H?  
 * DEPRECATED ?  
 Note: Left justified is drawString().  
@@ -46,22 +46,35 @@ Draw string right justified to X0.
 * STRING >> variable (const String&) or "" (const char*) to draw.  
 * X0,Y0 >> position  
 * FONT >> Optional ?  
-* Colour predefined in Text Colour??  
-* DEPRECATED ? 
+Ref : See _setTextColor()_   
 Note: Left justified is drawString(). 
+* DEPRECATED ?  
+  
+### setCursor(uint16_t X0, uint Y0, uint8_t FONT);
+Set the text cursor to position
+* X0,Y0 >> Point.  
+* FONT >> Set the font at the same time.
+Note : FONT has to be preset.
 
-### setCursor(x,y,?);
-* x,y >> Set the cursor position to x,y
-* ? >> Another parm optional ?
-### getCursorX();
-* Returns X int?
-### getCursorY();
-* Returns Y int?
-### setTextColor(FOREGROUND,BACKGROUND);
-* FOREGROUND >> required colour number
-* BACKGROUND >> optional colour number
-### setTextSize(M);
-* M >> multiplier of font size?
+### getCursorX(void);
+Get the text cursor X position.  
+* Returns int16_t X.
+
+### getCursorY(void);
+Get the text cursor Y position.
+* Returns int16_t Y.
+
+### setTextColor(uint16_t FOREGROUND, uint16_t BACKGROUND);
+Sets the text colour to foreground and background is transparent unless set.
+* FOREGROUND >> Required colour number
+* BACKGROUND >> Optional colour number
+Note : Foreground colour maybe overridden by individual functions.
+
+
+### setTextSize(uint8_t M);
+Allows use of multiple font sizes with out loading extra font sizes. ?? 
+* M >> Multiplier of font size.  
+
 ### setTextWrap(TRUE/FALSE);
 ### setTextDatum()	KEYWORD2
 ### getTextDatum()	KEYWORD2
@@ -75,8 +88,34 @@ Note: Left justified is drawString().
 * TEXT >> "", *pointer, NUM
 * TYPE >> CHR, HEX, DEC, OCT = Optional, DEFAULT CHR
 * print(); with the addition of lf & cr
+
 # Font functions
-### setFreeFont()	KEYWORD2
-### setTextFont(FONT);
-### textWidth()	KEYWORD2
-### fontHeight()	KEYWORD2
+### setFreeFont(FONT);
+Set the GFX free font.
+* FONT >> uint8_t.   
+* FONT >> const GFXfont.  
+
+### setTextFont(uint8_t FONT);
+Set the text font.
+
+### textWidth(STRING, uint8_t FONT);
+Return string width in pixels in a given font. If FONT is not given, use current font. ??
+* STRING >> variable (const String&) or "" (const char*) to calculate.    
+* FONT >> Optional. Use current font if not supplied.  
+* Returns uint16_t Width.  
+
+### fontHeight(FONT);
+Return the height of a font.  
+* FONT >> Optional. Use current font if not supplied.
+* Returns uint16_t Height.
+
+### fontLoaded(void);
+Return value showing fonts loaded
+* Returns uint16_t FONTS.
+
+### SetTextWrap(bool X, bool Y);
+Set text wrap at the end of line.
+* X >> Wrap at the end of line ( screen )??.
+* Y >> Wrap at the bottom of screen.
+
+
