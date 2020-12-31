@@ -39,7 +39,7 @@ Viewports have a number of potential uses:
 2.  render GUI items (menus etc) in a viewport, erase GUI item by redrawing whole screen,
 3.  this will be fast because only the viewport will be refreshed (e.g. clearing menu)
 4.  limit screen refresh to a particular area, e.g. changing numbers, icons or graph plotting
-5.  showing a small portion of a larger image or sprite, this allows panning and scrolling
+5.  showing a small portion of a larger image or sprite, this allows panning and scrolling  
 __Exmp: Viewport_Demo.ino__
 
 ### setViewport(uint_16 X0, uint_16 Y0, uint_16 X1, uint_16 Y1); =NO MATCH=
