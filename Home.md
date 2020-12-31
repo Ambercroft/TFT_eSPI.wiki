@@ -35,16 +35,17 @@ Reference to example programs
 
 ***
 ## TODO
-- [ ] Home
-- [ ] Button CLASS
-- [ ] Colour  
-- [ ] Drawing functions
-- [ ] Font functions 
-- [ ] Hardware
-- [ ] Image
-- [ ] Sprite CLASS 
-- [ ] Start here
-- [ ] Touch functions
+- [ ] Home | Clean up format when folders done
+- [ ] Button CLASS | All
+- [ ] Colour functions |
+- [ ] Drawing functions |
+- [ ] Font functions |
+- [ ] Hardware setup |
+- [ ] Image functions |
+- [ ] Sprite CLASS | All
+- [ ] Start here |
+- [ ] Text functions |
+- [ ] Touch functions |
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
