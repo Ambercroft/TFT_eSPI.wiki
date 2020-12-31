@@ -35,9 +35,14 @@ Reference to example programs
 
 ***
 ## TODO
+- [ ] Home
 - [ ] Button Class
-- [ ] Touch functions
+- [ ] 
+- [ ] Colour
+- [ ]
+
 - [ ] Start here
+- [ ] Touch functions
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
