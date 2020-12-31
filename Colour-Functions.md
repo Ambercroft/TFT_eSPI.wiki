@@ -17,7 +17,9 @@ Adding background colour overwrites existing text automatically
 ### alphaBlend()	KEYWORD2
 ### alphaBlend24()	KEYWORD2
 # Colours
-## Predefined  < Insert in Alphabetical order > < put modified colours ie. 'dark' with base colour >
+## Predefined
+1. Insert in Alphabetical order.
+2. Put modified colours ie. 'dark' with base colour.
 ### Default colour definitions
 * TFT_BLACK       0x0000      /*   0,   0,   0 */
 * TFT_BLUE        0x001F      /*   0,   0, 255 */
