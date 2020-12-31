@@ -33,14 +33,23 @@ Define an area to receive a a stream of pixels
 * X0,Y0 >> origin
 * X1,Y1 >> end point
 
-### setViewport() KEYWORD2 =NO MATCH=
-### resetViewport() KEYWORD2 =NO MATCH=
+### setViewport(uint_16 X0, uint_16 Y0, uint_16 X1, uint_16 Y1); =NO MATCH=
+Constrains the drawings to described window. ( ?? limitations ))
+* X0,Y0 >> origin
+* X1,Y1 >> end point
+
+### resetViewport(); =NO MATCH=
+Viewport is reset to the whole screen.
+
 ### getViewportX()	KEYWORD2 =NO MATCH=
 ### getViewportY() KEYWORD2 =NO MATCH=
 ### getViewportWidth()	KEYWORD2 =NO MATCH=
 ### getViewportHeight()	KEYWORD2 =NO MATCH=
 ### getViewportDatum()	KEYWORD2 =NO MATCH=
-### frameViewport() KEYWORD2 =NO MATCH=
+### frameViewport(uint_16 COLOUR, int? WD); =NO MATCH=
+Set a frame around the viewport.
+* COLOUR >> Standard colours.
+* WD >> Width of frame in pixels.
 
 ***
 
