@@ -38,9 +38,9 @@ Reference to example programs
 - [ ] Home
 - [ ] Button Class
 - [ ] 
-- [ ] Colour
-- [ ]
-
+- [ ] Colour  
+- [ ] Drawing functions
+- [ ] Font functions  
 - [ ] Start here
 - [ ] Touch functions
 
