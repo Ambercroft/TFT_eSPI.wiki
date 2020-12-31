@@ -36,11 +36,13 @@ Reference to example programs
 ***
 ## TODO
 - [ ] Home
-- [ ] Button Class
-- [ ] 
+- [ ] Button CLASS
 - [ ] Colour  
 - [ ] Drawing functions
-- [ ] Font functions  
+- [ ] Font functions 
+- [ ] Hardware
+- [ ] Image
+- [ ] Sprite CLASS 
 - [ ] Start here
 - [ ] Touch functions
 
