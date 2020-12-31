@@ -11,3 +11,7 @@
 ## SORT ME
 Put function here if uncertain the position to be placed on page.
 
+#include "myfont.h"
+#define MYFONT32 &myfont32pt8b // this is from "myfont.h" see bottom of file GFXfont
+setFreeFont(MYFONT32);
+Set the font to use.
