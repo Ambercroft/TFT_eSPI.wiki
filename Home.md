@@ -34,6 +34,10 @@ Reference to closely coupled functions
 Reference to example programs  
 
 ***
+## TODO
+- [ ] Button Class
+- [ ] Touch functions
+- [ ] Start here
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
