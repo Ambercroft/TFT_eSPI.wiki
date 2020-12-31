@@ -35,6 +35,7 @@ Reference to example programs
 
 ***
 ## TODO
+-----------|----------------------------------|---------------
 - [ ] Home | Clean up format when folders done
 - [ ] Button CLASS | All
 - [ ] Colour functions |
