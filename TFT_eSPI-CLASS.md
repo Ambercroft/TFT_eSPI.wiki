@@ -42,10 +42,11 @@ Viewports have a number of potential uses:
 5.  showing a small portion of a larger image or sprite, this allows panning and scrolling  
 **Ex:**  _Viewport_Demo.ino_
 
-### setViewport(uint_16 X0, uint_16 Y0, uint_16 X1, uint_16 Y1); =NO MATCH=
+### setViewport(uint_16 X0, uint_16 Y0, uint_16 X1, uint_16 Y1, bool DATUM);
 Constrains the drawings to described window. ( ?? limitations ))
 * X0,Y0 >> origin
 * X1,Y1 >> end point
+* DATUM >> Optional. FALSE = datum stays at TFT top left. TRUE = datum is set to ?
 
 ### resetViewport(); =NO MATCH=
 Viewport is reset to the whole screen.
@@ -57,6 +58,7 @@ Viewport is reset to the whole screen.
 ### getViewportDatum()	KEYWORD2 =NO MATCH=
 ### frameViewport(uint_16 COLOUR, int? WD); =NO MATCH=
 Set a frame around the viewport.
+Set a fame inside the viewport of width WD. Outside if WD is negative.
 * COLOUR >> Standard colours.
 * WD >> Width of frame in pixels.
 
