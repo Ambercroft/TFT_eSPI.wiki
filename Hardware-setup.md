@@ -10,5 +10,5 @@ Multiple setups are possible.
 ## Settings are dependant on project
 * Comment out specifics for the project
 * Duplicate file
-** Set project specific settings and include in project files
-** Remove any setting in the duplicate that are set in the original User_Setup.h
+* Set project specific settings and include in project files
+* Remove any setting in the duplicate that are set in the original User_Setup.h
