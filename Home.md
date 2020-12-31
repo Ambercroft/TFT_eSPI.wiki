@@ -16,7 +16,11 @@ Separate classes have the required class at the top and are titled with 'CLASS'.
 
 TFT_eSPI tft = TFT_eSPI();       // Invoke custom library
 
-Unless another class is invoked, all functions would use ( assume last line is used ) tft.function_name(); 
+Unless another class is invoked, all functions would use ( assume last line is used ) tft.function_name();
+## FLOW
+* Basic outline     -> See Start Here
+* Hardware settings -> See Hardware
+* Select specific functions 
 
 ## EDITING
 Any functions which are deprecated should be so marked but not removed. This should prevent the function from being added accidentally at a later date. Refer any replacement so the reader knows the the new programming structure.
