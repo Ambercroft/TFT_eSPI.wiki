@@ -17,7 +17,7 @@ Adding background colour overwrites existing text automatically
 ### alphaBlend()	KEYWORD2
 ### alphaBlend24()	KEYWORD2
 # Colours
-## Predefined  <Insert in Alphabetical order> <modified colours with base>
+## Predefined  < Insert in Alphabetical order > < put modified colours ie. 'dark' with base colour >
 ### Default colour definitions
 * TFT_BLACK       0x0000      /*   0,   0,   0 */
 * TFT_BLUE        0x001F      /*   0,   0, 255 */
@@ -69,7 +69,7 @@ Adding background colour overwrites existing text automatically
 Put function here if uncertain the position to be placed on page.
 
 
-
+`
 // Next is a special 16 bit colour value that encodes to 8 bits
 // and will then decode back to the same 16 bit value.
 // Convenient for 8 bit and 16 bit transparent sprites.
@@ -93,3 +93,4 @@ static const uint16_t default_4bit_palette[] PROGMEM = {
   TFT_DARKGREEN,// 13  Darker green colour
   TFT_NAVY,     // 14  Darker blue colour
   TFT_PINK      // 15
+`
