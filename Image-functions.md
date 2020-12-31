@@ -1,11 +1,12 @@
 # Image functions
 ## XBM
-### drawXBitmap(uint16_t X0, uint16_t Y0, const uint8 * XBM, int16_t W, int16_t H, uint16_t FGCOLOUR, uint16_t BGCOLOUR);
-?? How does this differ from drawBitmap()?
+### drawXBitmap(uint16_t X0, uint16_t Y0, const uint8 * XBM,   int16_t W, int16_t H, uint16_t FGCOLOUR, uint16_t BGCOLOUR);
+?? How does this differ from drawBitmap()? XBM format only?
 * X0,Y0 >> Origin.  
 *  W, H >> Width and height of image.  
 * FGCOLOUR >> Optional Foreground colour.
 * BGCOLOUR >> Optional background colour.  
+Put in a format of the XBM format > in a file or example
 
 ## BPM
 
