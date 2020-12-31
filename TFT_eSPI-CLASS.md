@@ -10,13 +10,18 @@ Return the pixel width of the display.
 Ref: _setRotation(); getRotation();_  
 
 # Functions
-### setRotation(uint8_t n);
-Rotate the screen orentation 
-* n >> 0 - 3 Clockwise rotation 90 degree steps
-* n >> 4 - 7 BMP drawing ?? separate for BMP  
+### setRotation(uint8_t N);
+Rotate the screen orientation 
+* N >> 0 - 3 Clockwise rotation 90 degree steps
+* N >> 4 - 7 BMP drawing ?? separate for BMP
+Note: This will always do the entire screen even if viewport is set.
+**REF:** _setViewport();_  
+  
 ### getRotation(void);
-Returns rotation value 
-* return uint_8   
+Returns rotation value N 
+* N >> 0 - 3 Clockwise rotation 90 degree steps
+* N >> 4 - 7 BMP drawing ?? separate for BMP 
+* Return uint_8 orientation.  
 Ref: _setRotation()_
 
 ### invertDisplay(bool i);
@@ -40,23 +45,39 @@ Viewports have a number of potential uses:
 3.  this will be fast because only the viewport will be refreshed (e.g. clearing menu)
 4.  limit screen refresh to a particular area, e.g. changing numbers, icons or graph plotting
 5.  showing a small portion of a larger image or sprite, this allows panning and scrolling  
-**Ex:**  _Viewport_Demo.ino_
+**Ref:**  _Viewport_Demo.ino_ _Viewport_commands.ino_
 
 ### setViewport(uint_16 X0, uint_16 Y0, uint_16 X1, uint_16 Y1, bool DATUM);
 Constrains the drawings to described window. ( ?? limitations ))
 * X0,Y0 >> origin
 * X1,Y1 >> end point
-* DATUM >> Optional. FALSE = datum stays at TFT top left. TRUE = datum is set to ?
+* DATUM >> Optional. FALSE = datum stays at TFT top left.
+* DATUM >> Default.  TRUE = datum is set to Viewport origin.
 
-### resetViewport(); =NO MATCH=
+### resetViewport(void);
 Viewport is reset to the whole screen.
 
-### getViewportX()	KEYWORD2 =NO MATCH=
-### getViewportY() KEYWORD2 =NO MATCH=
-### getViewportWidth()	KEYWORD2 =NO MATCH=
-### getViewportHeight()	KEYWORD2 =NO MATCH=
-### getViewportDatum()	KEYWORD2 =NO MATCH=
-### frameViewport(uint_16 COLOUR, int? WD); =NO MATCH=
+### getViewportX(void);
+Always returns Viewport X coordinate relative to screen left edge.
+* Return uint32_t X
+
+### getViewportY(void);
+Always returns Viewport Y coordinate relative to screen top edge.
+* Return uint32_t Y
+
+### getViewportWidth(void);
+Always returns width of viewport.
+* Return uint32_t W
+
+### getViewportHeight(void);
+Always returns height of viewport.
+* Return uint32_t H
+
+### getViewportDatum(void);
+Datum of the viewport (false = TFT corner, true = viewport corner)
+* Return bool P
+
+### frameViewport(uint_16 COLOUR, int16_t WD); ?? type for the WD
 Set a frame around the viewport.
 Set a fame inside the viewport of width WD. Outside if WD is negative.
 * COLOUR >> Standard colours.
