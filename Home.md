@@ -37,8 +37,8 @@ Reference to example programs
 ## TODO  
 Folder | Activity | Notes
 -----------|----------------------------------|---------------
-- [ ] Home | Clean up format when folders done
-- [ ] Button CLASS | All
+- [ ] Home | Clean up format when folders done | Stuff
+- [ ] Button CLASS|All
 - [ ] Colour functions |
 - [ ] Drawing functions |
 - [ ] Font functions |
