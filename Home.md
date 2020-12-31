@@ -34,7 +34,8 @@ Reference to closely coupled functions
 Reference to example programs  
 
 ***
-## TODO
+## TODO  
+Folder | Activity | Notes
 -----------|----------------------------------|---------------
 - [ ] Home | Clean up format when folders done
 - [ ] Button CLASS | All
