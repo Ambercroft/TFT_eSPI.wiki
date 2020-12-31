@@ -70,7 +70,8 @@ Draw a circle filled with COLOUR.
 * COLOUR : See standard colour types.  
 
 ### fillScreen(uint32_t COLOUR);
-Fill the screen with COLOUR.  
+Fill the screen with COLOUR.
+If a Viewport is set then only the viewport is filled. REF: _setViewport();_  
 * COLOUR : see standard colour types.  
 
 ### fillRoundRect(X,Y,H,W,COLOUR);
