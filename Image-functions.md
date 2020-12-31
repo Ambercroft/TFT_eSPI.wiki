@@ -4,7 +4,7 @@
 ?? How does this differ from drawBitmap()?
 * X0,Y0 >> Origin.  
 *  W, H >> Width and height of image.  
-* FGCOLOUR >> Foreground colour.  ?? optional 
+* FGCOLOUR >> Optional Foreground colour.
 * BGCOLOUR >> Optional background colour.  
 
 ## BPM
