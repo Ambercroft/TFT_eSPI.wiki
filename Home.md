@@ -35,20 +35,19 @@ Reference to example programs
 
 ***
 ## TODO  
-Folder | Activity | Notes
------------|----------------------------------|---------------
-Home | Clean up format when folders done | Stuff
-Home | Clean up format when folders done | Stuff
-Button CLASS|All
-- [ ] Colour functions |
-- [ ] Drawing functions |
-- [ ] Font functions |
-- [ ] Hardware setup |
-- [ ] Image functions |
-- [ ] Sprite CLASS | All
-- [ ] Start here |
-- [ ] Text functions |
-- [ ] Touch functions |
+Done|Folder | Activity | Notes
+----|-------|----------------------------------|---------------
+|Home | Clean up format when folders done |  
+|Button CLASS|All  
+|Colour functions |  
+|Drawing functions |  
+|Font functions |  
+|Hardware setup |  
+|Image functions |  
+|Sprite CLASS | All  
+|Start here |  
+|Text functions |  
+|Touch functions |  
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
