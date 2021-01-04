@@ -46,8 +46,9 @@ Done|Folder | Activity | Notes
 . |Drawing functions |  2 Outline, 2 Fill def not started |  
 . |Font functions |  ALL
 . |Hardware setup |  Started, need to figure out structure |
-. |Image functions |  
-. |Sprite CLASS | All  
+. |Image functions | All |  
+. |Installation | Just added from existing Wiki |  
+. |Sprite CLASS | All  |
 . |Start here |  
 . |Text functions |  
 . |Touch functions |  
