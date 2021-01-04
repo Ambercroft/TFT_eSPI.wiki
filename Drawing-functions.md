@@ -1,5 +1,5 @@
 # Primitives
-### drawPixel(X,Y,COLOUR); =NO REF=
+### drawPixel(X,Y,COLOUR);  
 Set a pixel to COLOUR
 * X0,Y0 >> point
 
