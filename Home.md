@@ -1,4 +1,4 @@
-<h1> Welcome to the TFT_eSPI wiki! </h1>
+# Welcome to the TFT_eSPI wiki!
 
 The directories are divided into groups:  
 
