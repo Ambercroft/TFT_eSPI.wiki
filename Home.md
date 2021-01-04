@@ -51,7 +51,7 @@ Done|Folder | Activity | Notes
 . |Sprite CLASS | All  |
 . |Start here |  Base layout almost complete |
 . |Text functions |  conflicts, ??, 4 functions |
-. |Touch functions |  
+. |Touch functions |  All |
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
