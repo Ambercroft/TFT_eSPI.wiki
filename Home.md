@@ -1,6 +1,6 @@
 # Welcome to the TFT_eSPI wiki!
-This is not the main repository. Go there unless you are editing the Wiki.
-[Main Repository]<https://github.com/bohmer/TFT_eSPI/wiki
+This is not the main repository. Go there unless you are editing the Wiki.  
+![Main Repository]<https://github.com/Bodmer/TFT_eSPI/wiki
 
 The directories are divided into groups:  
 
