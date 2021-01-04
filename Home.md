@@ -43,7 +43,7 @@ Done|Folder | Activity | Notes
 . |Home | Clean up format when folders done |  
 . |Button CLASS| ?? and REF: |
 . |Colour functions |  3 def not started | table for colours  
-. |Drawing functions |  
+. |Drawing functions |  2 Outline, 2 Fill def not started |  
 . |Font functions |  
 . |Hardware setup |  
 . |Image functions |  
