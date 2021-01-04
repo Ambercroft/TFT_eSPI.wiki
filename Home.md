@@ -14,7 +14,7 @@ Separate classes have the required class at the top and are titled with 'CLASS'.
 #include <TFT_eSPI.h> // Hardware-specific library
 #include <SPI.h>
 
-TFT_eSPI tft = TFT_eSPI();       // Invoke custom library
+TFT_eSPI tft = TFT_eSPI();       // Invoke custom library <https://github.com/Ambercroft/TFT_eSPI/wiki/TFT_eSPI-CLASS>
 
 Unless another class is invoked, all functions would use ( assume last line is used ) tft.function_name();
 ## FLOW
