@@ -49,8 +49,8 @@ Done|Folder | Activity | Notes
 . |Image functions | All |  
 . |Installation | Just added from existing Wiki |  
 . |Sprite CLASS | All  |
-. |Start here |  
-. |Text functions |  
+. |Start here |  Base layout almost complete |
+. |Text functions |  conflicts, ??, 4 functions |
 . |Touch functions |  
 
 ## SORT ME
