@@ -4,8 +4,7 @@
 
 # Button functions
 
-### initButton( TFT_eSPI *gfx, int16_t XC, int16_t YC, uint16_t W, uint16_t H,
- uint16_t OUTLINE_C, uint16_t FILL_C, uint16_t TEXT_C, char *TEXT, uint8_t TEXT_s);   
+### initButton( TFT_eSPI *gfx, int16_t XC, int16_t YC, uint16_t W, uint16_t H, uint16_t OUTLINE_C, uint16_t FILL_C, uint16_t TEXT_C, char *TEXT, uint8_t TEXT_s);   
 Classic button has origin at the centre of the button. See initButtonUL.
 * XC, YC >> Origin is centre of button.
 *  W,  H >> Width & Height of button.
@@ -15,8 +14,7 @@ Classic button has origin at the centre of the button. See initButtonUL.
 * TEXT >> " " or * to text.
 * TEXT_s >> Text size. 0 - 255 
 
-### initButtonUL( TFT_eSPI *gfx, int16_t X1, int16_t Y1, uint16_t W, uint16_t H,
- uint16_t OUTLINE_C, uint16_t FILL_C, uint16_t TEXT_C, char *TEXT, uint8_t TEXT_s);  
+### initButtonUL( TFT_eSPI *gfx, int16_t X1, int16_t Y1, uint16_t W, uint16_t H, uint16_t OUTLINE_C, uint16_t FILL_C, uint16_t TEXT_C, char *TEXT, uint8_t TEXT_s);  
 Updated button function. Origin is at upper left (UL).
 * X1, Y1 >> Origin at upper left.
 *  W,  H >> Width & Height of button.
