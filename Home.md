@@ -1,5 +1,5 @@
 # Welcome to the TFT_eSPI wiki!
-This is not the main repository. Go there unless you are editing the Wiki.  
+This is not the main repository. Go there unless you are editing **this** Wiki.  
 [Main Repository](https://github.com/Bodmer/TFT_eSPI/wiki)
 
 This **HOME PAGE** is only for development. Normal **Start here** will be the normal beginning.
