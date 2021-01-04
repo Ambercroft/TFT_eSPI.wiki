@@ -1,9 +1,8 @@
 # Welcome to the TFT_eSPI wiki!
 This is not the main repository. Go there unless you are editing the Wiki.  
-![Main Repository]<https://github.com/Bodmer/TFT_eSPI/wiki>
+![Main Repository] <https://github.com/Bodmer/TFT_eSPI/wiki>
 
-The directories are divided into groups:  
-
+## The directories are divided into groups:  
 Functions rely on the TFT_eSPI Class are titled with 'function'. 
  
 Separate classes have the required class at the top and are titled with 'CLASS'.
