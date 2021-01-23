@@ -28,19 +28,19 @@ Updated button function. Origin is at upper left (UL).
 Adjust label datum. Is this perm?? just for buttons??
 
 ### drawButton(bool INVERT, String TEXT);
-Draw the button once everything is setup.
-INVERT >> TRUE, Swap the text and button colours.
-TEXT >> Text to display on button.
+Draw the button once everything is setup.  
+INVERT >> TRUE, Swap the text and button colours.  
+TEXT >> Text to display on button.  
 **REF** _initButtonUL()_ _initButton()_
 
-### contains(int16_t X, int16_t Y);
-* X,Y >> Coordinates to check
-**Returns** bool >> TRUE if in button area.
+### contains(int16_t X, int16_t Y);  
+* X,Y >> Coordinates to check  
+**Returns** bool >> TRUE if in button area.  
 
-### press(BOOL STATE);
-Set the button to a state.
-Records/remembers the last state.
-STATE >> TRUE/FALSE
+### press(BOOL STATE);  
+Set the button to a state.  
+Records/remembers the last state.  
+STATE >> TRUE/FALSE  
 
 ### isPressed();  
 What is the state of the button?  
@@ -56,5 +56,5 @@ Was the button released since it was last checked?
 
 ***
 
-## SORT ME
+## SORT ME  
 Put function here if uncertain the position to be placed on page.
