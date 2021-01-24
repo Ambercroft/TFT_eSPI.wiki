@@ -59,8 +59,8 @@ Draw a circle with COLOUR.
 Support function for _drawRoundRect()_  
 * X0,Y0 >> Origin  
 * R >> Radius  
-* CORNERNAME >> ??  
-* COLOUR : See standard colour types. 
+* CORNERNAME >> Determines which corner is being drawn. ??
+* COLOUR : See standard colour types.  
 **REF**  _drawRoundRect()_  
 
 ### drawTriangle(uint32_t X0, uint32_t Y0, uint32_t X1, uint32_t Y2, uint32_t X2, uint32_t Y3, uint32_t COLOUR);
@@ -100,7 +100,7 @@ Draw a rounded corner rectangle outline.
 Support function for _fillRoundRect()_  
 * X0,Y0 >> Origin  
 * R >> Radius  
-* CORNERNAME >> ??  
+* CORNERNAME >> Determines which corner is being drawn. ??    
 * COLOUR : See standard colour types. 
 **REF**  _fillRoundRect()_
  
