@@ -1,29 +1,29 @@
 # Primitives
 ### drawPixel(X,Y,COLOUR);  
-Set a pixel to COLOUR
-* X0,Y0 >> point
+Set a pixel to COLOUR  
+* X0,Y0 >> Point to be set.  
 
-### readPixel(int32_t X0, int32_t Y0);
-Read 565 format pixel colours from a pixel.
-* X0,Y0 >> point
-Returns uint16_t ( 565pixel format );
+### readPixel(int32_t X0, int32_t Y0);  
+Read 565 format pixel colours from a pixel.  
+* X0,Y0 >> Point to be read.  
+Returns uint16_t ( 565pixel format );  
 
-### drawLine(uint32_t X0, uint32_t Y0, uint32_t X1, uint32_t Y1, uint32_t COLOUR);
+### drawLine(uint32_t X0, uint32_t Y0, uint32_t X1, uint32_t Y1, uint32_t COLOUR);  
 Draw a line between two points with COLOUR.  
-* X0,Y0 >> Origin  
-* X1,Y1 >> End point  
-* COLOUR : See standard colour types  
+* X0,Y0 >> Origin.  
+* X1,Y1 >> End point.  
+* COLOUR : See standard colour types.  
 
 ### drawFastVLine(uint32_t X0, uint32_t Y0, uint32_t H, uint32_t COLOUR);
 Draw a line between two points, vertical offset with COLOUR.  
-* X0,Y0 >> Origin  
-* H >> End point offset  
+* X0,Y0 >> Origin.  
+* H >> End point offset.  
 * COLOUR : See standard colour types  
 
 ### drawFastHLine(uint32_t X0, uint32_t Y0, uint32_t W, uint32_t COLOUR);
 Draw a line between two points, horizontal offset with COLOUR.  
-* X0,Y0 >> Origin  
-* W >> End point offset  
+* X0,Y0 >> Origin.  
+* W >> End point offset.  
 * COLOUR : See standard colour types.  
 
 # Shapes
