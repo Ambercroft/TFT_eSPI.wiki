@@ -25,22 +25,26 @@ Updated button function. Origin is at upper left (UL).
 * TEXT_s >> Text size. 0 - 255 
 
 ### setLabelDatum(int16_t x_delta, int16_t y_delta, uint8_t datum);
-Adjust label datum. Is this perm?? just for buttons??
+Adjust label datum. Is this perm?? just for buttons??  
+* x_delta >>  
+* y_delta >>  
+* datum >>  
 
 ### drawButton(bool INVERT, String TEXT);
 Draw the button once everything is setup.  
-INVERT >> TRUE, Swap the text and button colours.  
-TEXT >> Text to display on button.  
+* INVERT >> TRUE, Swap the text and button colours.  
+* TEXT >> Text to display on button.  
 **REF** _initButtonUL()_ _initButton()_
 
 ### contains(int16_t X, int16_t Y);  
 * X,Y >> Coordinates to check  
+
 **Returns** bool >> TRUE if in button area.  
 
 ### press(BOOL STATE);  
 Set the button to a state.  
 Records/remembers the last state.  
-STATE >> TRUE/FALSE  
+* STATE >> TRUE/FALSE  
 
 ### isPressed();  
 What is the state of the button?  
