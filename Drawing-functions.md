@@ -85,8 +85,9 @@ Draw a circle filled with COLOUR.
 
 ### fillScreen(uint32_t COLOUR);
 Fill the screen with COLOUR.
-If a Viewport is set then only the viewport is filled. REF: _setViewport();_  
-* COLOUR : see standard colour types.  
+If a Viewport is set then only the viewport is filled.
+* COLOUR : see standard colour types.   
+**REF** _setViewport()_  
 
 ### fillRoundRect(int32_t X, int32_t Y, int32_t W, int32_t H, int32_t R, uint32_t COLOUR);  
 Draw a rounded corner rectangle outline.
@@ -101,7 +102,7 @@ Support function for _fillRoundRect()_
 * X0,Y0 >> Origin  
 * R >> Radius  
 * CORNERNAME >> Determines which corner is being drawn. ??    
-* COLOUR : See standard colour types. 
+* COLOUR : See standard colour types.  
 **REF**  _fillRoundRect()_
  
 ### fillEllipse(uint32_t 32 X0, uint32_t Y0, uint32_t RX, uint32_t RY, uint32_t COLOUR);
