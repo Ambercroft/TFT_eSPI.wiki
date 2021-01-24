@@ -3,8 +3,17 @@
 * FG >> FOREGROUND required
 * BG >> BACKGROUND optional
 Adding background colour overwrites existing text automatically 
-### pushColor() KEYWORD2
-### pushColors() KEYWORD2
+### pushColor(uint16_t COLOUR, uint32_t LEN);
+Push a single pixel.  
+* COLOUR >> Standard colour.  
+* LEN >> Optional push to more than one pixel.  
+### pushColors(uint16_t *data, uint32_t LEN, bool SWAP);  
+Push an array of pixels. 
+Assumed that _setAddrWindow()_ has been called.
+* *data >> Array  
+* LEN >> Number of bytes.  
+* SWAP >> Optional byte order ??  
+**REF** _setAddrWindow()_  
 ### writeColor()	KEYWORD2
 ### color565(R,G,B); ?
 * 5 bits for Red from #FF
