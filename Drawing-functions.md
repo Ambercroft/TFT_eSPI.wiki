@@ -34,7 +34,14 @@ Draw a rectangle between two points with COLOUR.
 * W , H >> Offset to end point.   
 * COLOUR : See standard colour types  
 
-### drawRoundRect(X,Y,H,W,COLOUR);
+### drawRoundRect(int32_t X, int32_t Y, int32_t W, int32_t H, int32_t R, uint32_t COLOUR);  
+Draw a rounded corner rectangle outline.
+* X0,Y0 >> Origin.
+* W >> Width.
+* H >> Height.
+* R >> Radius for corners.
+* COLOUR : See standard colour types  
+
 ### drawEllipse(uint32_t 32 X0, uint32_t Y0, uint32_t RX, uint32_t RY, uint32_t COLOUR);
 Draw an ellispe with COLOUR.  
 * X0,Y0 >> Centre point  
@@ -48,7 +55,14 @@ Draw a circle with COLOUR.
 * R >> Radius  
 * COLOUR : See standard colour types.  
 
-### drawCircleHelper()	KEYWORD2
+### drawCircleHelper(int32_t X0, int32_t Y0, int32_t R, uint8_t CORNERNAME, uint32_t COLOUR);  
+Support function for _drawRoundRect()_  
+* X0,Y0 >> Origin  
+* R >> Radius  
+* CORNERNAME >> ??  
+* COLOUR : See standard colour types. 
+**REF**  _drawRoundRect()_  
+
 ### drawTriangle(uint32_t X0, uint32_t Y0, uint32_t X1, uint32_t Y2, uint32_t X2, uint32_t Y3, uint32_t COLOUR);
 Draw a triangle with COLOUR.  
 * X0,Y0 >> Point one.  
@@ -74,8 +88,22 @@ Fill the screen with COLOUR.
 If a Viewport is set then only the viewport is filled. REF: _setViewport();_  
 * COLOUR : see standard colour types.  
 
-### fillRoundRect(X,Y,H,W,COLOUR);
-### fillCircleHelper()	KEYWORD2
+### fillRoundRect(int32_t X, int32_t Y, int32_t W, int32_t H, int32_t R, uint32_t COLOUR);  
+Draw a rounded corner rectangle outline.
+* X0,Y0 >> Origin.
+* W >> Width.
+* H >> Height.
+* R >> Radius for corners.
+* COLOUR : See standard colour types  
+
+### fillCircleHelper(int32_t X0, int32_t Y0, int32_t R, uint8_t CORNERNAME, uint32_t COLOUR);  
+Support function for _fillRoundRect()_  
+* X0,Y0 >> Origin  
+* R >> Radius  
+* CORNERNAME >> ??  
+* COLOUR : See standard colour types. 
+**REF**  _fillRoundRect()_
+ 
 ### fillEllipse(uint32_t 32 X0, uint32_t Y0, uint32_t RX, uint32_t RY, uint32_t COLOUR);
 Draw an ellispe filled with COLOUR.  
 * X0,Y0 >> Centre point.  
