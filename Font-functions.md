@@ -3,7 +3,7 @@
 ### loadFont()	KEYWORD2
 ### fontsLoaded	KEYWORD2
 ### unloadFont()	KEYWORD2
-### getUnicodeIndex()	KEYWORD2
+### getUnicodeIndex(uniCode
 ### showFont()	KEYWORD2
 
 ***
