@@ -46,12 +46,13 @@ Done|Folder | Activity | Notes
 . |Drawing functions | Review  
 . |Font functions | Function defs not found
 . |Hardware setup |  Started, need to figure out structure |
-. |Image functions | All |  
+. |Image functions | Example links needed
 . |Installation | Just added from existing Wiki |  
 . |Sprite CLASS | All  |
 . |Start here |  Base layout almost complete |
 . |Text functions |  conflicts, ??, 4 functions |
-. |Touch functions |  All |
+. |Touch functions |  All |  
+. |ALL | Example links | !! and ?? fixes required  
 
 ## SORT ME
 Put functions here if uncertain the position to be placed in this WIKI.
